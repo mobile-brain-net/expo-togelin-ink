@@ -43,6 +43,12 @@
     "updates": {
       "requestHeaders": {
         "expo-channel-name": "production"
+      },
+      "url": "https://u.expo.dev/176f0587-7a6b-42ce-b72e-2a0a928103e5"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "176f0587-7a6b-42ce-b72e-2a0a928103e5"
       }
     }
   }
